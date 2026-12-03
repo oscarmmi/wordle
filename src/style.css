@@ -187,3 +187,44 @@ button {
   .tile { height: 52px; font-size: 20px; }
   .key { min-width: 28px; height: 48px; }
 }
+
+html.embed,
+html.embed body,
+html.embed #app {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+}
+html.embed .shell {
+  max-width: none;
+  min-height: 0;
+  height: 100%;
+  padding: 10px 12px 8px;
+  gap: 8px;
+}
+html.embed .top { padding-bottom: 8px; gap: 8px; }
+html.embed h1 { font-size: 22px; margin: 2px 0 0; }
+html.embed .eyebrow { font-size: 9px; }
+html.embed .ghost, html.embed .solid { padding: 6px 10px; }
+html.embed .board {
+  flex: 1;
+  min-height: 0;
+  align-content: center;
+}
+html.embed .row {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  max-width: min(100%, 320px);
+  margin: 0 auto;
+  gap: 5px;
+}
+html.embed .tile {
+  height: auto;
+  aspect-ratio: 1;
+  font-size: clamp(16px, 4.5dvh, 22px);
+}
+html.embed .keyboard { margin-top: 0; gap: 5px; }
+html.embed .key { min-width: 24px; height: clamp(36px, 7dvh, 48px); padding: 0 6px; }
+html.embed .hint { display: none; }
